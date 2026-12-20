@@ -1,3 +1,5 @@
+![Japan Robotics](./assets/repo-cover.svg)
+
 # Japan Robotics & Career Atlas
 Research snapshot: 12 December 2026. This is a local-first personal application tool, not a live job feed.
 
@@ -25,3 +27,7 @@ The database preserves all 75 original company entries, 90 original university e
 - Japan Dev discovery: https://japan-dev.com/robotics-jobs-in-japan
 - Official checked links are stored per entry (source + date). A checked source means a relevant page was retrieved during research, not that the role remains open or that all details on the row were verified.
 - `database.json` is the machine-readable snapshot. Both HTML files embed this same snapshot; editing JSON alone does not automatically update their embedded data. Original file preserved separately as `original_index.html`.
+
+---
+
+[← Varad Naik · Project index](https://github.com/17vrdnyk)
